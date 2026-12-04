@@ -15,7 +15,7 @@ bazel_dep(name = "buildifier_prebuilt", version = "8.0.1", dev_dependency = True
 bazel_dep(name = "google_benchmark", version = "1.9.4", dev_dependency = True)
 bazel_dep(name = "rules_doxygen", version = "2.6.4", dev_dependency = True)
 bazel_dep(name = "rules_rust", version = "0.69.0", dev_dependency = True)
-bazel_dep(name = "rules_shell", version = "0.6.1", dev_dependency = True)
+bazel_dep(name = "rules_shell", version = "0.10.0", dev_dependency = True)
 
 
 # Patch rules_rust to work with the PATH set by our Nix shell. The release
